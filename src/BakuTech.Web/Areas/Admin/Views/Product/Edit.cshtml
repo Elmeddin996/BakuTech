@@ -1,4 +1,5 @@
 @model BakuTech.Web.Areas.Admin.ViewModels.Products.UpdateProductViewModel
+@inject Microsoft.Extensions.Configuration.IConfiguration Configuration
 
 @{
     ViewData["Title"] = "Edit Product";
@@ -448,7 +449,38 @@
 
 </div>
 
+
+
 @section Scripts
 {
     <partial name="_ValidationScriptsPartial" />
+
+    <script src="https://cdn.tiny.cloud/1/@(Configuration["TinyMCE:ApiKey"])/tinymce/8/tinymce.min.js"
+            referrerpolicy="origin"
+            crossorigin="anonymous"></script>
+
+    <script>
+        tinymce.init({
+            selector: 'textarea[name="Product.DescriptionAz"], textarea[name="Product.DescriptionEn"], textarea[name="Product.DescriptionRu"]',
+            height: 350,
+            menubar: true,
+            plugins: 'lists link table code',
+            toolbar: 'undo redo | blocks | bold italic underline | fontsize | align | bullist numlist | link table | removeformat | code',
+            content_style: 'body { font-family: Arial, sans-serif; font-size: 14px; }',
+            setup: function (editor) {
+                editor.on('change input undo redo', function () {
+                    editor.save();
+                });
+            },
+            branding: false
+        });
+
+                const editForm = document.querySelector('form[asp-action="Edit"], form[enctype="multipart/form-data"]');
+
+        if (editForm) {
+            editForm.addEventListener('submit', function () {
+                tinymce.triggerSave();
+            });
+        }
+    </script>
 }

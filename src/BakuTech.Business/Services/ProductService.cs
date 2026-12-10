@@ -53,6 +53,10 @@ public class ProductService : IProductService
     {
         var product = _mapper.Map<Product>(dto);
 
+        product.DescriptionAz = ProductDescriptionSanitizer.Sanitize(product.DescriptionAz);
+        product.DescriptionEn = ProductDescriptionSanitizer.Sanitize(product.DescriptionEn);
+        product.DescriptionRu = ProductDescriptionSanitizer.Sanitize(product.DescriptionRu);
+
         product.SlugAz = $"{SlugHelper.Generate(product.NameAz)}-{SlugHelper.Generate(product.Code)}";
         product.SlugEn = $"{SlugHelper.Generate(product.NameEn)}-{SlugHelper.Generate(product.Code)}";
         product.SlugRu = $"{SlugHelper.Generate(product.NameRu)}-{SlugHelper.Generate(product.Code)}";
@@ -71,6 +75,10 @@ public class ProductService : IProductService
             throw new KeyNotFoundException("Product not found.");
 
         _mapper.Map(dto, product);
+
+        product.DescriptionAz = ProductDescriptionSanitizer.Sanitize(product.DescriptionAz);
+        product.DescriptionEn = ProductDescriptionSanitizer.Sanitize(product.DescriptionEn);
+        product.DescriptionRu = ProductDescriptionSanitizer.Sanitize(product.DescriptionRu);
 
         product.SlugAz = $"{SlugHelper.Generate(product.NameAz)}-{SlugHelper.Generate(product.Code)}";
         product.SlugEn = $"{SlugHelper.Generate(product.NameEn)}-{SlugHelper.Generate(product.Code)}";
