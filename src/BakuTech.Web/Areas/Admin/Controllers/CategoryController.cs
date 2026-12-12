@@ -154,6 +154,18 @@ public class CategoryController : BaseAdminController
                 DescriptionEn = category.DescriptionEn,
                 DescriptionRu = category.DescriptionRu,
 
+                SeoTitleAz = category.SeoTitleAz,
+                SeoTitleEn = category.SeoTitleEn,
+                SeoTitleRu = category.SeoTitleRu,
+
+                SeoDescriptionAz = category.SeoDescriptionAz,
+                SeoDescriptionEn = category.SeoDescriptionEn,
+                SeoDescriptionRu = category.SeoDescriptionRu,
+
+                SeoKeywordsAz = category.SeoKeywordsAz,
+                SeoKeywordsEn = category.SeoKeywordsEn,
+                SeoKeywordsRu = category.SeoKeywordsRu,
+
                 Image = category.Image,
                 Icon = category.Icon,
 

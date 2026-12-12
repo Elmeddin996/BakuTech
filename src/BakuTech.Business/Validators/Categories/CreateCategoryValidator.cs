@@ -1,3 +1,4 @@
+
 using FluentValidation;
 using BakuTech.Business.DTOs.Categories;
 
@@ -39,5 +40,32 @@ public sealed class CreateCategoryValidator : AbstractValidator<CreateCategoryDt
 
         RuleFor(x => x.DescriptionRu)
             .MaximumLength(2000);
+
+        RuleFor(x => x.SeoTitleAz)
+            .MaximumLength(255);
+
+        RuleFor(x => x.SeoTitleEn)
+            .MaximumLength(255);
+
+        RuleFor(x => x.SeoTitleRu)
+            .MaximumLength(255);
+
+        RuleFor(x => x.SeoDescriptionAz)
+            .MaximumLength(500);
+
+        RuleFor(x => x.SeoDescriptionEn)
+            .MaximumLength(500);
+
+        RuleFor(x => x.SeoDescriptionRu)
+            .MaximumLength(500);
+
+        RuleFor(x => x.SeoKeywordsAz)
+            .MaximumLength(1000);
+
+        RuleFor(x => x.SeoKeywordsEn)
+            .MaximumLength(1000);
+
+        RuleFor(x => x.SeoKeywordsRu)
+            .MaximumLength(1000);
     }
 }

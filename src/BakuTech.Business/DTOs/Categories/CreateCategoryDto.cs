@@ -18,6 +18,18 @@ public class CreateCategoryDto
     public string? DescriptionEn { get; set; }
     public string? DescriptionRu { get; set; }
 
+    public string? SeoTitleAz { get; set; }
+    public string? SeoTitleEn { get; set; }
+    public string? SeoTitleRu { get; set; }
+
+    public string? SeoDescriptionAz { get; set; }
+    public string? SeoDescriptionEn { get; set; }
+    public string? SeoDescriptionRu { get; set; }
+
+    public string? SeoKeywordsAz { get; set; }
+    public string? SeoKeywordsEn { get; set; }
+    public string? SeoKeywordsRu { get; set; }
+
     public string? Image { get; set; }
 
     public string? Icon { get; set; }

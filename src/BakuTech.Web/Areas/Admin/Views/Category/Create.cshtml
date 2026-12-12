@@ -114,6 +114,82 @@
                 <span asp-validation-for="Category.DescriptionRu" class="text-danger"></span>
             </div>
 
+            <!-- SEO Settings -->
+            <div class="card border mb-4">
+                <div class="card-header bg-light">
+                    <h5 class="mb-0">
+                        <i class="bi bi-search me-2"></i>
+                        SEO Settings
+                    </h5>
+                </div>
+
+                <div class="card-body">
+                    <h6 class="mb-3">SEO Title</h6>
+
+                    <div class="mb-3">
+                        <label asp-for="Category.SeoTitleAz" class="form-label">SEO Title (Azerbaijani)</label>
+                        <input asp-for="Category.SeoTitleAz" class="form-control" maxlength="255" />
+                        <span asp-validation-for="Category.SeoTitleAz" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Category.SeoTitleEn" class="form-label">SEO Title (English)</label>
+                        <input asp-for="Category.SeoTitleEn" class="form-control" maxlength="255" />
+                        <span asp-validation-for="Category.SeoTitleEn" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Category.SeoTitleRu" class="form-label">SEO Title (Russian)</label>
+                        <input asp-for="Category.SeoTitleRu" class="form-control" maxlength="255" />
+                        <span asp-validation-for="Category.SeoTitleRu" class="text-danger"></span>
+                    </div>
+
+                    <hr />
+
+                    <h6 class="mb-3">SEO Description</h6>
+
+                    <div class="mb-3">
+                        <label asp-for="Category.SeoDescriptionAz" class="form-label">SEO Description (Azerbaijani)</label>
+                        <textarea asp-for="Category.SeoDescriptionAz" class="form-control" rows="3" maxlength="500"></textarea>
+                        <span asp-validation-for="Category.SeoDescriptionAz" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Category.SeoDescriptionEn" class="form-label">SEO Description (English)</label>
+                        <textarea asp-for="Category.SeoDescriptionEn" class="form-control" rows="3" maxlength="500"></textarea>
+                        <span asp-validation-for="Category.SeoDescriptionEn" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Category.SeoDescriptionRu" class="form-label">SEO Description (Russian)</label>
+                        <textarea asp-for="Category.SeoDescriptionRu" class="form-control" rows="3" maxlength="500"></textarea>
+                        <span asp-validation-for="Category.SeoDescriptionRu" class="text-danger"></span>
+                    </div>
+
+                    <hr />
+
+                    <h6 class="mb-3">SEO Keywords</h6>
+
+                    <div class="mb-3">
+                        <label asp-for="Category.SeoKeywordsAz" class="form-label">SEO Keywords (Azerbaijani)</label>
+                        <textarea asp-for="Category.SeoKeywordsAz" class="form-control" rows="2" maxlength="1000"></textarea>
+                        <span asp-validation-for="Category.SeoKeywordsAz" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Category.SeoKeywordsEn" class="form-label">SEO Keywords (English)</label>
+                        <textarea asp-for="Category.SeoKeywordsEn" class="form-control" rows="2" maxlength="1000"></textarea>
+                        <span asp-validation-for="Category.SeoKeywordsEn" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Category.SeoKeywordsRu" class="form-label">SEO Keywords (Russian)</label>
+                        <textarea asp-for="Category.SeoKeywordsRu" class="form-control" rows="2" maxlength="1000"></textarea>
+                        <span asp-validation-for="Category.SeoKeywordsRu" class="text-danger"></span>
+                    </div>
+                </div>
+            </div>
+
             <div class="mb-3">
                 <label asp-for="ImageFile" class="form-label">Image</label>
 
